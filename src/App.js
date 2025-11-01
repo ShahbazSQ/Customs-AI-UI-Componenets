@@ -9,7 +9,7 @@ export default function App() {
   const [isLoading, setIsLoading] = useState(false);
   const [apiKey, setApiKey] = useState('');
   const [showApiInput, setShowApiInput] = useState(true);
-  const [selectedModel, setSelectedModel] = useState('gemini-1.5-flash');
+  const [selectedModel, setSelectedModel] = useState('gemini-2.5-flash');
   const [isListening, setIsListening] = useState(false);
   const [error, setError] = useState('');
   const recognitionRef = useRef(null);
@@ -160,8 +160,8 @@ export default function App() {
                 onChange={(e) => setSelectedModel(e.target.value)}
                 className="appearance-none bg-slate-800 border border-slate-700 rounded-lg px-4 py-2 pr-10 cursor-pointer hover:bg-slate-700 transition-colors text-sm"
               >
-                <option value="gemini-1.5-flash">Gemini 1.5 Flash</option>
-                <option value="gemini-1.5-pro">Gemini 1.5 Pro</option>
+                <option value="gemini-2.5-flash">Gemini 2.5 Flash</option>
+                <option value="gemini-2.5-pro">Gemini 2.5 Pro</option>
                 <option value="gemini-pro">Gemini Pro</option>
               </select>
               <ChevronDown className="absolute right-3 top-1/2 -translate-y-1/2 w-4 h-4 pointer-events-none" />
